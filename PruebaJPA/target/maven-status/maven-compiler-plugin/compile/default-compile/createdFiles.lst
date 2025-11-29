@@ -1,0 +1,8 @@
+clases\Inicio.class
+per\ControladoraPersistencia.class
+per\AlumnoJpaController.class
+per\exceptions\PreexistingEntityException.class
+per\exceptions\IllegalOrphanException.class
+logica\Alumno_.class
+logica\Alumno.class
+per\exceptions\NonexistentEntityException.class
